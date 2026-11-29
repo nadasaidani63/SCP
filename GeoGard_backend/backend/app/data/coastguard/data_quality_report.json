@@ -1,0 +1,39 @@
+{
+  "analysis_status": "experimental - not validated for prediction",
+  "region": "Hammamet, Tunisia",
+  "crs_analysis": "EPSG:32632",
+  "transects_total": 226,
+  "transects_with_historical_imagery": 78,
+  "transects_with_seaward_direction": 78,
+  "transects_with_trend_analysis": 71,
+  "years_used": [
+    1985,
+    1993,
+    2001,
+    2009,
+    2011,
+    2013,
+    2015
+  ],
+  "years_excluded": {
+    "1989": "too few annotated pixels (52)",
+    "1991": "too few annotated pixels (42)",
+    "1997": "too few annotated pixels (16)",
+    "1999": "too few annotated pixels (52)",
+    "2007": "no annotated shoreline pixels (only land noise detected)"
+  },
+  "method": "burned-in yellow (255,255,0) pixels, 30 m, within 400 m of 2023 shoreline; pixel footprints sampled along transects; crossings clustered with 100 m gap",
+  "resolution_m": 30,
+  "method_offset_vs_2023_m": {
+    "median": 9.8,
+    "share_within_30m_pct": 86.6,
+    "note": "constant positive offset in all years, no time trend: attributed to method/resolution difference, not erosion"
+  },
+  "trend_result": {
+    "no_imagery_coverage": 148,
+    "no_detectable_change": 71,
+    "insufficient_dates": 7
+  },
+  "detection_limit": "about 1 m/yr over 30 years (30 m pixel); slower change is not resolvable",
+  "conclusion": "No shoreline change detectable above 30 m resolution in 1985-2015. This is not evidence of stability. No predictive model is provided because the data cannot support one."
+}

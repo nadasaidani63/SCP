@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Hammamet_Sentinel2_L2A_2023-08-18">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/SCP-main/Satellite_Bands/Sentinel2_2023/Hammamet_Sentinel2_L2A_2023-08-18.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

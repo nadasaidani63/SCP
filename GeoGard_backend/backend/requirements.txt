@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+numpy
+geopandas
+rasterio
+shapely
+scikit-learn

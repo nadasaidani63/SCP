@@ -1,0 +1,3 @@
+source,year,shoreline_count,erosion_rate,regression_r2,standard_error,confidence_interval,geometry_length_m
+Export_Output_2.shp,2020,8.0,1.27,0.77,6.4,0.7,34.44752185500519
+Shoreline_Hammamet_2023-08-18.gpkg,2023,,,,,,22595.445274608326
